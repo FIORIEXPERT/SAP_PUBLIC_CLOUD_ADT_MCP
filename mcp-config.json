@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "sap-public-cloud": {
+      "command": "node",
+      "args": ["C:/Users/lenovo/Projects/mcp-sap-public-cloud/dist/index.js"],
+      "env": {
+        "SAP_URL": "https://your-tenant.s4hana.cloud.sap",
+        "SAP_CLIENT": "100",
+        "SAP_AUTH_TYPE": "sso",
+        "SAP_ALLOW_WRITE": "0",
+        "SAP_LANGUAGE": "EN",
+        "SAP_BROWSER_PROFILE_DIR": "C:/Users/lenovo/.adt_browser_profile",
+        "SAP_BROWSER_HEADLESS": "true",
+        "NODE_TLS_REJECT_UNAUTHORIZED": "0"
+      }
+    }
+  }
+}
