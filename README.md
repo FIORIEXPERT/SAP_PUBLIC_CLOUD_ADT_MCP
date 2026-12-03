@@ -1,6 +1,8 @@
 # MCP Server for SAP Public Cloud
 
 A Model Context Protocol (MCP) server providing tools for ABAP development on SAP Public Cloud with SSO authentication.
+<img width="1107" height="833" alt="image" src="https://github.com/user-attachments/assets/157b8030-85da-41b0-aa76-c178ac9fef53" />
+<img width="1105" height="808" alt="image" src="https://github.com/user-attachments/assets/0d4dc423-a477-411b-8c55-dcfcf41dec20" />
 
 ## Features
 
